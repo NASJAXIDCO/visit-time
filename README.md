@@ -1,2 +1,2 @@
-# visit-time
-Standalone visit-time calculator; calculations happen locally on the device.
+# Visit Time Calculator
+An unofficial browser-only time calculator. No stored times, accounts, trackers or backend. Accepts HMM, HHMM, H:MM and HH:MM in 24-hour time and validates chronological order. Public static website; no customer records or other tools are included. Open in Safari and add to the Home Screen to use the web app.
